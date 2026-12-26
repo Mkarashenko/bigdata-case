@@ -1,0 +1,6 @@
+.git/
+data/
+out/
+docs/
+__pycache__/
+*.md

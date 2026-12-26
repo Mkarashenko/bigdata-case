@@ -1,0 +1,34 @@
+seed: 42
+output: data/events_full.csv
+start: "2026-02-02 00:00:00"
+days: 28
+volume:
+  sessions: 12000
+  users: 3000
+  max_views: 4            # просмотров в сессии: от 1 до max_views
+funnel:
+  cart_prob: 0.12         # просмотр -> корзина
+  purchase_prob: 0.45     # корзина -> покупка
+  category_cart_boost:    # множитель cart_prob по категориям
+    electronics: 0.6
+    books: 1.8
+    clothes: 1.0
+    sports: 1.1
+dirt:                     # доли от числа чистых строк, 0 отключает вид
+  duplicates: 0.030
+  empty_user: 0.012
+  empty_price: 0.008
+  negative_price: 0.006
+  zero_price: 0.004
+  typo_event_type: 0.010
+catalog:                  # [товар, категория, цена, вес популярности]
+  - [p100, electronics, 14990, 10]
+  - [p101, electronics, 34990, 6]
+  - [p102, electronics, 4990, 8]
+  - [p205, books, 590, 7]
+  - [p206, books, 890, 5]
+  - [p207, books, 1290, 3]
+  - [p310, clothes, 2490, 9]
+  - [p311, clothes, 5990, 5]
+  - [p400, sports, 3290, 6]
+  - [p401, sports, 1490, 4]

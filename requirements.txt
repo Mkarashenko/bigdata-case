@@ -1,0 +1,6 @@
+pyspark==3.5.1
+pymongo==4.20.3
+redis==8.2.1
+kafka-python==2.2.15
+pyyaml
+pytest
